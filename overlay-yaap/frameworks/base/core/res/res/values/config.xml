@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: 2025-2026 YAAP
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Whether device supports increased touch sensitivity (glove mode) -->
+    <bool name="config_supportGloveMode">true</bool>
+</resources>
