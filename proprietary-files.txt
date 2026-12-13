@@ -462,6 +462,7 @@ vendor/etc/public.libraries.txt
 
 # OPLUS Charger
 odm/bin/hw/gauged
+odm/bin/hw/ufcsd
 odm/bin/hw/vendor.oplus.hardware.charger-V11-service
 odm/bin/hw/wlschgd
 odm/etc/init/vendor.oplus.hardware.charger-V11-service.rc
